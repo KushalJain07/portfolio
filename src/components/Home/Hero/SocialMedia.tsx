@@ -1,27 +1,27 @@
 import SocialCard from "./SocialCard";
-import FacebookIcon from "@app/assets/social/facebook.svg?react";
+import InstagramIcon from "@app/assets/social/instagram.svg?react";
 import LinkedinIcon from "@app/assets/social/linkedin.svg?react";
 import GmailIcon from "@app/assets/social/gmail.svg?react";
 import GitHubIcon from "@app/assets/social/github.svg?react";
 
 const socialLinks = [
   {
-    path: "https://www.linkedin.com/in/nataliia-luibynets/",
+    path: "https://www.linkedin.com/in/kushal-jain-b25698291/",
     icon: LinkedinIcon,
     label: "LinkedIn"
   },
   {
-    path: "https://github.com/IntToLong/",
+    path: "https://github.com/KushalJain07",
     icon: GitHubIcon,
     label: "GitHub"
   },
   {
-    path: "https://inttolong.github.io/Resume/",
-    icon: FacebookIcon,
-    label: "Resume"
+    path: "https://www.instagram.com/kushalagainsttheworld",
+    icon: InstagramIcon,
+    label: "Instagram"
   },
   {
-    path: "https://mail.google.com/mail/?view=cm&fs=1&to=liubynets.nataliia@gmail.com&su=Connect%20Request&body=Hi%2C%20Nataliia%21",
+    path: "https://mail.google.com/mail/?view=cm&fs=1&to=jainkushal785%40gmail.com",
     icon: GmailIcon,
     label: "Email"
   }

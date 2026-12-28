@@ -8,78 +8,65 @@ export const linksInfo: NavLink[] = [
   { title: "Skills", path: "#skills" },
   { title: "Projects", path: "#projects" },
   { title: "Contact", path: "#contact" }
-];
-
-export const projectsData: ProjectType[] = [
+];export const projectsData: ProjectType[] = [
   {
-    imgSrc: "src/assets/ukrify.png",
-    imgAlt: "Ukrify extension banner",
+    imgSrc: "src/assets/retireright.png",
+    imgAlt: "RetireRight AI screenshot",
     id: 1,
-    title: "Ukrify - Chrome Extension",
+    title: "RetireRight AI - will your plan work?",
     description:
-      "This project is a lightweight Chrome extension that instantly converts text typed in the wrong keyboard layout (English → Ukrainian) without needing to delete or retype. It eliminates the need to delete and retype text by allowing users to simply highlight the text and click to convert it. The extension is designed to be simple, fast, and hassle-free, with features that let you either copy the corrected text to the clipboard or replace it in place.",
-    demo: "https://chromewebstore.google.com/detail/ukrify/fbfgapejodfnnmfijbhkgjakcmbfbcpo",
-    github: "https://github.com/IntToLong/UKRIFY",
-    technologies: [
-      "Vanilla JavaScript",
-      "DOM",
-      "Chrome Extension API",
-      "Clipboard API"
-    ],
+      "A retirement planning tool that uses statistics to estimate how likely your plan is to succeed, highlighting risks so you know what to act on.",
+    demo: "https://acm-hacks-2027.onrender.com",
+    github: "https://github.com/KushalJain07/acm-hacks-2027",
+    technologies: ["AI", "Statistics"],
     ariaLabel: {
-      demo: "View Ukrify live demo",
-      github: "View Ukrify project source code on GitHub"
+      demo: "View RetireRight AI live demo",
+      github: "View RetireRight AI source code on GitHub"
     }
   },
   {
-    imgSrc: "src/assets/quickquiz1.png",
-    imgAlt: "QuickQuiz website screenshot",
+    imgSrc: "src/assets/vaahanrasid.png",
+    imgAlt: "VaahanRasid app screenshot",
     id: 2,
-    title: "QuickQuiz - AI-generated quizzes",
+    title: "VaahanRasid - React Native app",
     description:
-      "This project is a quiz application that uses Google's Gemini AI to create personalized quizzes based on topic, difficulty, and question count. It provides a seamless learning experience through an intuitive user interface, offering real-time feedback. The app features AI-generated quizzes with adjustable complexity, clear distinctions between correct and incorrect answers, and a responsive design with strong test coverage.",
-    demo: "https://quick-quiz-delta.vercel.app/",
-    github: "https://github.com/IntToLong/QuickQuiz",
-    technologies: [
-      "Next.js",
-      "Google Gemini API",
-      "CSS Modules",
-      "Redux",
-      "Jest"
-    ],
+      "An app live on the Play Store. During my internship at Code Celestial I worked mainly on its frontend, building creative and interactive screens.",
+    demo: "https://play.google.com/store/apps/details?id=com.vahanrasid&hl=en_IN",
+    github: "",
+    technologies: ["React Native"],
     ariaLabel: {
-      demo: "View QuickQuiz live demo",
-      github: "View QuickQuiz project source code on GitHub"
+      demo: "View VaahanRasid on the Play Store",
+      github: "Source code is private"
     }
   },
   {
-    imgSrc: "src/assets/resumeLight.png",
-    imgAlt: "Resume website screenshot",
+    imgSrc: "src/assets/ingres.png",
+    imgAlt: "Ingres 2.0 screenshot",
     id: 3,
-    title: "Resume - interactive online resume",
+    title: "Ingres 2.0 - ask groundwater data questions",
     description:
-      "This project is a personal interactive online resume with a modern, responsive design and a dynamic canvas background. It is a visually engaging and functional portfolio that provides quick access to my LinkedIn and GitHub profiles. The resume includes features like a dark mode toggle for comfortable viewing, is optimized for printing, and allows users to download a PDF version for offline use.",
-    demo: "https://inttolong.github.io/Resume/",
-    github: "https://github.com/IntToLong/Resume",
-    technologies: ["HTML5", "Tailwind CSS", "TypeScript", "Vite"],
+      "Built for Smart India Hackathon 2025 on a Central Ground Water Board problem statement. It lets you query years of groundwater spreadsheets in plain English: an LLM writes the SQL, Postgres runs it and a response model explains the result, with RAG for grounding. I worked on the SQL pipeline and the RAG grounding.",
+    demo: "https://www.scribd.com/document/941389935/Rough",
+    github: "https://github.com/Shivam10-7/Ingres-2.0",
+    technologies: ["LLM", "RAG", "SQL", "PostgreSQL"],
     ariaLabel: {
-      demo: "View Resume live demo",
-      github: "View Resume project source code on GitHub"
+      demo: "View Ingres 2.0 live demo",
+      github: "View Ingres 2.0 source code on GitHub"
     }
   },
   {
-    imgSrc: "src/assets/portfolio.png",
-    imgAlt: "Portfolio website screenshot",
+    imgSrc: "src/assets/relay.png",
+    imgAlt: "Relay screenshot",
     id: 4,
-    title: "Portfolio - recursion",
+    title: "Relay - payment webhook event generator",
     description:
-      "This project is an online portfolio that serves as a professional hub for showcasing my work. It features a dedicated projects block, which provides detailed descriptions of my various projects and professional accomplishments. This site, a project in itself, embodies the principle of recursion by acting as both a platform for my work and a tangible example of my web development capabilities.",
-    demo: "https://inttolong.github.io/portfolio/",
-    github: "https://github.com/IntToLong/portfolio",
-    technologies: ["React", "Tailwind CSS", "TypeScript", "Vite"],
+      "A payment simulation I built to learn backend development. It generates success and failure events through Express routes, triggered from a simple web page, to explore how payment webhooks work.",
+    demo: "YOUR_RELAY_DEMO_URL",
+    github: "https://github.com/KushalJain07/stripe-webhook-clone",
+    technologies: ["Node.js", "TypeScript", "Express"],
     ariaLabel: {
-      demo: "View Portfolio live demo",
-      github: "View Portfolio project source code on GitHub"
+      demo: "View Relay live demo",
+      github: "View Relay source code on GitHub"
     }
   }
 ];

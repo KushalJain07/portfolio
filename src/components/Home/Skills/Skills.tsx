@@ -2,7 +2,7 @@ import CssIcon from "@app/assets/skills/css.svg?react";
 import GitIcon from "@app/assets/skills/git.svg?react";
 import HtmlIcon from "@app/assets/skills/html.svg?react";
 import JavaScriptIcon from "@app/assets/skills/javascript.svg?react";
-import JestIcon from "@app/assets/skills/jest.svg?react";
+import LangGraphIcon from "@app/assets/skills/langgraph.svg?react";
 import NextJsIcon from "@app/assets/skills/nextjs.svg?react";
 import ReactIcon from "@app/assets/skills/react.svg?react";
 import ReduxIcon from "@app/assets/skills/redux.svg?react";
@@ -44,6 +44,11 @@ const skills = [
     className: defaultStyles
   },
   {
+    title: "React Native",
+    icon: ReactIcon,
+    className: defaultStyles
+  },
+  {
     title: "Next JS",
     icon: NextJsIcon,
     className: defaultStyles
@@ -54,9 +59,9 @@ const skills = [
     className: `${defaultStyles} group-hover:stroke-primary-white`
   },
   {
-    title: "Jest",
-    icon: JestIcon,
-    className: defaultStyles
+    title: "LangGraph",
+    icon: LangGraphIcon,
+    className: `${defaultStyles} group-hover:stroke-primary-white`
   },
   {
     title: "GIT",

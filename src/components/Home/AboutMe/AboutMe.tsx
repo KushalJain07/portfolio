@@ -1,4 +1,4 @@
-import girl from "@app/assets/girl.svg";
+import guy from "@app/assets/guy.png";
 import { useCursorHover } from "@app/hooks/useCursorHover";
 import { motion } from "motion/react";
 
@@ -10,7 +10,7 @@ export default function AboutMe() {
       id="about"
     >
       <div className="flex-center lg:w-1/2">
-        <img src={girl} alt="girl illustration" />
+        <img src={guy} alt="guy illustration" />
       </div>
       <div className="lg:w-1/2">
         <h3 className="text-primary-white mb-10 text-[28px]/[114%] tracking-tight lg:text-5xl/[117%]">
@@ -18,56 +18,70 @@ export default function AboutMe() {
           <span className="font-extrabold">Me</span>
         </h3>
         <article
-          className="flex flex-col gap-4 text-zinc-300"
+          className="flex flex-col gap-8 text-lg/6 text-zinc-300 lg:text-xl/7"
           onMouseEnter={() => handleMouseEnter(150)}
           onMouseLeave={() => handleMouseLeave(40)}
         >
-          <motion.p
+          <motion.div
+            className="flex flex-col gap-4"
             initial={{ y: 50, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
             transition={{ duration: 1, type: "spring" }}
             viewport={{ once: true }}
           >
-            I am a highly motivated and detail-oriented Entry-Level Front-End
-            Developer with a strong passion for building modern and responsive
-            web applications. My foundation is built on core technologies like
-            HTML, CSS, JavaScript (ES6+), and React. Through a series of
-            hands-on projects, I have developed a solid understanding of
-            component-based architecture, seamless API integration, and creating
-            user-friendly interfaces. My eagerness to contribute to a
-            collaborative team and grow within a dynamic development environment
-            drives me to consistently expand my skill set.
-          </motion.p>
-          <motion.p
+            <p>
+              My journey started with what users see and touch. I built my base in
+              HTML, CSS, JavaScript and React, then took it to mobile during my
+              software engineering internship at Code Celestial. There I worked
+              mainly on VaahanRasid, a React Native app that's now live on the
+              Play Store. My job was to make its frontend creative and
+              interactive while keeping it easy to use. Shipping something real
+              taught me that a good screen is only half the story, because every
+              tap depends on a system behind it doing its job.
+            </p>
+            <ul className="list-disc pl-5">
+              <li>Built interactive React Native interfaces for a published app</li>
+              <li>Comfortable with TypeScript, Next.js, Redux and Tailwind</li>
+            </ul>
+          </motion.div>
+
+          <motion.div
+            className="flex flex-col gap-4"
             initial={{ y: 50, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
             transition={{ duration: 2, type: "spring" }}
             viewport={{ once: true }}
           >
-            My technical expertise is complemented by practical experience with
-            tools and libraries essential for modern development. I am
-            proficient in state management with Redux Toolkit, testing with Jest
-            and React Testing Library, and version control using Git and GitHub.
-            I am also familiar with full-stack technologies such as Node.js and
-            MongoDB, which allows me to understand both the front-end and
-            back-end aspects of a project. My formal training, including courses
-            from Academind and the EPAM UpSkill Program, has provided me with a
-            comprehensive understanding of industry best practices.
-          </motion.p>
-          <motion.p
-            initial={{ y: 50, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
-            transition={{ duration: 3, type: "spring" }}
-            viewport={{ once: true }}
-          >
-            Beyond my technical skills, I am a committed problem-solver with a
-            strong analytical mindset, honed during my academic studies. I have
-            applied this disciplined approach to my projects, such as QuickQuiz
-            AI, a responsive application that leverages Gemini AI, and the
-            Ukrify Chrome Extension, which enhances productivity for bilingual
-            users. These projects demonstrate my ability to translate complex
-            ideas into functional, clean, and intuitive digital products.
-          </motion.p>
+            <p>
+              That's what pulled me into the backend. At Smart India Hackathon
+              2025, where I was a finalist, I worked on Ingres 2.0 for a Central
+              Ground Water Board problem: about a decade of national groundwater
+              data buried in yearly spreadsheets. I built the pipeline where an
+              LLM turns a plain-English question into SQL, Postgres runs it and a
+              response model explains the result. When prompting alone wasn't
+              enough to keep answers informed, I added RAG to ground them. I also
+              work with MongoDB on the database side and use Git and GitHub to
+              track changes and manage my code. I've carried the same curiosity
+              into payments and financial planning, and I'm now looking for a
+              backend internship where my work makes a real system more useful and
+              dependable.
+            </p>
+            <ul className="list-disc pl-5">
+              <li>
+                <strong>Ingres 2.0:</strong> turned groundwater spreadsheets into
+                something you can simply ask
+              </li>
+              <li>
+                <strong>Relay:</strong> built a Node, TypeScript and Express event
+                generator to learn how payment webhooks work
+              </li>
+              <li>
+                <strong>RetireRight AI:</strong> uses statistics to estimate your
+                retirement plan's chance of success, so uncertainty becomes a
+                number you can act on
+              </li>
+            </ul>
+          </motion.div>
         </article>
       </div>
     </section>

@@ -1,5 +1,5 @@
 import SocialMedia from "./SocialMedia";
-import girl from "@app/assets/girlWithLaptop.svg";
+import guy from "@app/assets/guyWithlaptop.png";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "motion/react";
 
@@ -17,7 +17,7 @@ export default function Hero() {
           <h1>
             <span>Hello, I'm</span>{" "}
             <TypeAnimation
-              sequence={["Junior", 3000, "", 1000, "Nataliia", 1000]}
+              sequence={["Kushal Jain", 1000, "", 1000, "Kushal Jain", 1000]}
               wrapper="span"
               speed={50}
               style={{ fontWeight: 800, display: "inline-block" }}
@@ -26,23 +26,20 @@ export default function Hero() {
             />
           </h1>
           <p>
-            <span className="font-extrabold">Frontend </span>
+            <span className="font-extrabold">Backend </span>
             <span className="text-primary-white text-stroke-1 text-stroke-primary-black font-extrabold">
               Developer
             </span>
           </p>
           <p>
             <span>Based In </span>
-            <span className="font-extrabold">Poland.</span>
+            <span className="font-extrabold">India.</span>
           </p>
         </div>
         <p className="text-base/6 font-normal text-zinc-500">
-          I am a passionate and highly motivated technology enthusiast with a
-          strong focus on building innovative solutions and continuously
-          expanding my skills. My goal is to grow as a developer and contribute
-          to meaningful projects within the dynamic and ever-evolving tech
-          industry, applying my skills to solve real-world problems.
+          You pay, the screen says "success", and you move on. Behind that tick, one server still has to tell another what just happened, and that message is called a webhook. I got curious enough to build Relay, a payment webhook event generator, with Node, TypeScript and Express.
         </p>
+       
         <div className="lg:mt-10">
           <SocialMedia />
         </div>
@@ -56,8 +53,8 @@ export default function Hero() {
         viewport={{ once: true }}
       >
         <img
-          src={girl}
-          alt="girl with laptop"
+          src={guy}
+          alt="guy with laptop"
           fetchPriority="high"
           className="max-h-[750px] pb-8 sm:w-[539px] xl:w-630"
         />

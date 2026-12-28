@@ -1,5 +1,4 @@
 import { useRef, useState } from "react";
-import emailjs from "@emailjs/browser";
 import Input from "./Input";
 import Modal from "@app/components/UI/Modal";
 import CheckIcon from "@app/assets/check.svg?react";
@@ -7,7 +6,6 @@ import ErrorIcon from "@app/assets/error.svg?react";
 import FormActions from "./FormActions";
 import { emailRegex } from "@app/constants";
 import { STATUS, type Status } from "@app/types/status";
-import TemporarilyUnavailable from "./TemporarilyUnavailable";
 
 export default function Form() {
   const [sentStatus, setSentStatus] = useState<Status | null>(null);
@@ -44,25 +42,19 @@ export default function Form() {
       return;
     }
 
-    if (formElement) {
-      emailjs
-        .sendForm(
-          import.meta.env.VITE_SERVICE_ID,
-          import.meta.env.VITE_TEMPLATE_ID,
-          formElement,
-          {
-            publicKey: import.meta.env.VITE_PUBLIC_KEY
-          }
-        )
-        .then(() => {
-          setSentStatus(STATUS.SUCCESS);
-        })
-        .catch((error) => {
-          setSentStatus(STATUS.ERROR);
-          console.log("FAILED...", error.text);
-        })
-        .finally(() => setIsClicked(false));
+    const name = (formData.get("name") as string) || "";
+    const title = (formData.get("title") as string) || "";
+    const gmailComposeUrl =
+      "https://mail.google.com/mail/?view=cm&fs=1&to=jainkushal785%40gmail.com" +
+      `&su=${encodeURIComponent(title)}` +
+      `&body=${encodeURIComponent(`Hi Kushal,\n\n${message}\n\nFrom: ${name}\nEmail: ${email}`)}`;
+
+    const composeWindow = window.open(gmailComposeUrl, "_blank");
+    if (composeWindow) {
+      composeWindow.opener = null;
     }
+    setIsClicked(false);
+    setSentStatus(composeWindow ? STATUS.SUCCESS : STATUS.ERROR);
   };
 
   return (
@@ -89,7 +81,6 @@ export default function Form() {
           required
         ></textarea>
         <FormActions isClicked={isClicked} />
-        <TemporarilyUnavailable />
       </form>
       <Modal open={!!sentStatus} onClose={() => setSentStatus(null)}>
         <div>
@@ -98,7 +89,7 @@ export default function Form() {
               <div className="flex-center w-full">
                 <CheckIcon className="h-20 w-20" />
               </div>
-              <p>Your message is sent!</p>
+              <p>Gmail compose opened. Send your message there!</p>
             </>
           )}
           {sentStatus === STATUS.ERROR && (

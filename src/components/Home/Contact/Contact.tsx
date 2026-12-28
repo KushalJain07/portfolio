@@ -37,11 +37,11 @@ export default function Contact() {
             <p className="flex items-center">
               <EmailIcon className="mr-3 h-5 w-5" />
               <a
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=liubynets.nataliia@gmail.com&su=Connect%20Request&body=Hi%2C%20Nataliia%21"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=jainkushal785%40gmail.com"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                liubynets.nataliia@gmail.com
+                jainkushal785@gmail.com
               </a>
             </p>
           </div>
