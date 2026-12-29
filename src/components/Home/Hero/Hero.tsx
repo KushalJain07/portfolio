@@ -1,5 +1,5 @@
 import SocialMedia from "./SocialMedia";
-import guy from "@app/assets/guyWithlaptop.png";
+import guy from "@app/assets/guyWithLaptop.svg";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "motion/react";
 
